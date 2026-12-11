@@ -41,11 +41,10 @@ $$Life=\int\limits_{birth}^{death} {happiness \over time} \times \Delta time$$
 <br/>
 
 ![115834477-dbab4500-a447-11eb-908a-139a6edaec5c](https://github.com/LahiruHarshana/LahiruHarshana/assets/124744833/d5f490aa-d12a-45eb-935a-535c05da9261)
-
 <!-- ================= GitTrace Dynamic Showcase ================= -->
 <p align="center">
   <a href="https://gitranktrace.vercel.app/sri_lanka?user=ThiroshMadhusha" target="_blank">
-    <img width="100%" src="https://git-trace-card.helloxpergen.workers.dev/?user=ThiroshMadhusha&country=sri_lanka&rank=5&name=Thirosh%20Madhusha&commits=26532&repos=92&followers=1130&stars=751&card=activity&v=1795712051" alt="GitRankTrace Activity Wave Chart" />
+    <img width="100%" src="https://git-trace-card.helloxpergen.workers.dev/?user=ThiroshMadhusha&country=sri_lanka&rank=5&name=Thirosh%20Madhusha&card=activity&v=1211" alt="GitRankTrace Activity Wave Chart" />
   </a>
 </p>
 
@@ -54,14 +53,14 @@ $$Life=\int\limits_{birth}^{death} {happiness \over time} \times \Delta time$$
     <td width="50%" align="center">
       <p align="center">
         <a href="https://gitranktrace.vercel.app/sri_lanka?user=ThiroshMadhusha" target="_blank">
-          <img src="https://git-trace-card.helloxpergen.workers.dev/?user=ThiroshMadhusha&country=sri_lanka&rank=5&name=Thirosh%20Madhusha&commits=26532&repos=92&followers=1130&stars=751&card=profile&v=1795712194" alt="GitRankTrace Developer Card" />
+          <img src="https://git-trace-card.helloxpergen.workers.dev/?user=ThiroshMadhusha&country=sri_lanka&rank=5&name=Thirosh%20Madhusha&card=profile&v=1211" alt="GitRankTrace Developer Card" />
         </a>
       </p>
     </td>
     <td width="50%" align="center">
       <p align="center">
         <a href="https://gitranktrace.vercel.app/sri_lanka?user=ThiroshMadhusha" target="_blank">
-          <img src="https://git-trace-card.helloxpergen.workers.dev/?user=ThiroshMadhusha&country=sri_lanka&rank=5&name=Thirosh%20Madhusha&commits=26532&repos=92&followers=1130&stars=751&card=bento&v=1795712147" alt="GitRankTrace Stats & Grade Card" />
+          <img src="https://git-trace-card.helloxpergen.workers.dev/?user=ThiroshMadhusha&country=sri_lanka&rank=5&name=Thirosh%20Madhusha&card=bento&v=1211" alt="GitRankTrace Stats & Grade Card" />
         </a>
       </p>
     </td>
@@ -73,10 +72,9 @@ $$Life=\int\limits_{birth}^{death} {happiness \over time} \times \Delta time$$
 🐍 Snake Eat my Contribution Graph
 <p align="center">
   <a href="https://gitranktrace.vercel.app/sri_lanka?user=ThiroshMadhusha" target="_blank">
-    <img src="https://git-trace-card.helloxpergen.workers.dev/?user=ThiroshMadhusha&country=sri_lanka&rank=5&name=Thirosh%20Madhusha&commits=26532&repos=92&followers=1130&stars=751&card=snake&v=1795713390" alt="GitRankTrace Contribution Snake" />
+    <img width="100%" src="https://git-trace-card.helloxpergen.workers.dev/?user=ThiroshMadhusha&country=sri_lanka&rank=5&name=Thirosh%20Madhusha&card=snake&v=1211" alt="GitRankTrace Contribution Snake" />
   </a>
 </p>
-
 <!-- ============================================================= -->
 
 <br>
