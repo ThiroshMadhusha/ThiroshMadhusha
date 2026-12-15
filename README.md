@@ -204,7 +204,6 @@ Student Name: Jayathunga T.M.
 **Counting of visitors to this page started on August 20, 2024.**
 <a href="https://github.com/ThiroshMadhusha/github-readme-streak-stats">
   
-[![committers.top badge](https://user-badge.committers.top/sri_lanka_private/ThiroshMadhusha.svg)](https://user-badge.committers.top/sri_lanka_private/ThiroshMadhusha)
 
 </a>
 <p>
